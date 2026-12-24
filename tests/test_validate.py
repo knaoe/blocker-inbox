@@ -110,6 +110,8 @@ class SchemaTest(ValidateTestCase):
         ok, lines = self.run_check(example("item", title=None, recommend={"key": "Z", "reason": "Fastest."}))
         self.assertFalse(ok)
         self.assertEqual(len(lines), 2, lines)
+        self.assertTrue(any("'title' is a required property" in line for line in lines), lines)
+        self.assertTrue(any("recommend.key 'Z'" in line for line in lines), lines)
 
 
 class ItemRulesTest(ValidateTestCase):

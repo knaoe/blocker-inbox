@@ -34,7 +34,6 @@ struct ConfirmAnswerView: View {
                     Button("やめる") {
                         dismiss()
                     }
-                    .buttonStyle(.link)
                 }
             }
             .navigationTitle("答えの確認")

@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10FFB2C9B812D836CB6BF630 /* ItemLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B42774AFB91390A3DF7835A6 /* ItemLoader.swift */; };
+		1546A9234C2CC8F6ECF3209C /* BlockerInboxTrialApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36F34A6BBB80370EA1BD8EB /* BlockerInboxTrialApp.swift */; };
+		5C248509103D80830E243E68 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9006DFE4EBCADF747C77ACA6 /* ItemDetailView.swift */; };
+		9BA44B0DB353F87D8F50CDD6 /* ItemLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767F93A700A799813A2916C4 /* ItemLoaderTests.swift */; };
+		AE0FE3DF977EB570639ADFA8 /* BlockerItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE978F74ABCF227A42800AF4 /* BlockerItem.swift */; };
+		D00D7EBFBCD263D570061AC2 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33BB4637DBDEBB61F19C915 /* InboxView.swift */; };
+		D58DE49BAEEC6FFC0894DA89 /* item.json in Resources */ = {isa = PBXBuildFile; fileRef = 05E4F2BA14D87E00B4821EA9 /* item.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		855ED6C4255D919D5D68A075 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1AB8EB082993419DE534C9B2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D795E814F02DE854F5670E16;
+			remoteInfo = BlockerInboxTrial;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05E4F2BA14D87E00B4821EA9 /* item.json */ = {isa = PBXFileReference; includeInIndex = 1; name = item.json; path = ../../../examples/item.json; sourceTree = "<group>"; };
+		6B53177F3B6B1ED350C90CB7 /* BlockerInboxTrial.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlockerInboxTrial.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		767F93A700A799813A2916C4 /* ItemLoaderTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemLoaderTests.swift; sourceTree = "<group>"; };
+		9006DFE4EBCADF747C77ACA6 /* ItemDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		A341B494987449E01E7BFB8B /* BlockerInboxTrialTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlockerInboxTrialTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A6B9299C994332C065FF3762 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		B42774AFB91390A3DF7835A6 /* ItemLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemLoader.swift; sourceTree = "<group>"; };
+		CE978F74ABCF227A42800AF4 /* BlockerItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerItem.swift; sourceTree = "<group>"; };
+		D33BB4637DBDEBB61F19C915 /* InboxView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
+		E36F34A6BBB80370EA1BD8EB /* BlockerInboxTrialApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerInboxTrialApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71AADB70F42867A93E8A296A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		977131D9DD81D1A345EBE1A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2013C14FEDEDE5A2534774C6 /* BlockerInboxTrial */ = {
+			isa = PBXGroup;
+			children = (
+				E36F34A6BBB80370EA1BD8EB /* BlockerInboxTrialApp.swift */,
+				D33BB4637DBDEBB61F19C915 /* InboxView.swift */,
+				9006DFE4EBCADF747C77ACA6 /* ItemDetailView.swift */,
+				CE978F74ABCF227A42800AF4 /* BlockerItem.swift */,
+				B42774AFB91390A3DF7835A6 /* ItemLoader.swift */,
+				05E4F2BA14D87E00B4821EA9 /* item.json */,
+			);
+			name = BlockerInboxTrial;
+			path = BlockerInboxTrial;
+			sourceTree = "<group>";
+		};
+		75103DE86E02C943BB7875D2 = {
+			isa = PBXGroup;
+			children = (
+				8A6566E7CECE131518513893 /* Products */,
+				2013C14FEDEDE5A2534774C6 /* BlockerInboxTrial */,
+				EFF82F5C2B0776C48196F9DA /* BlockerInboxTrialTests */,
+			);
+			sourceTree = "<group>";
+		};
+		8A6566E7CECE131518513893 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B53177F3B6B1ED350C90CB7 /* BlockerInboxTrial.app */,
+				A341B494987449E01E7BFB8B /* BlockerInboxTrialTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EFF82F5C2B0776C48196F9DA /* BlockerInboxTrialTests */ = {
+			isa = PBXGroup;
+			children = (
+				767F93A700A799813A2916C4 /* ItemLoaderTests.swift */,
+			);
+			name = BlockerInboxTrialTests;
+			path = BlockerInboxTrialTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		582FFB03589CABC4FDADBCD7 /* BlockerInboxTrialTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0365078D13001A0F5150C088 /* Build configuration list for PBXNativeTarget "BlockerInboxTrialTests" */;
+			buildPhases = (
+				97FF30A7688DC6AC8529C32D /* Sources */,
+				71AADB70F42867A93E8A296A /* Frameworks */,
+				DF76F87FB780CD48EC46D56D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5C0DEBB7F466DC4C4817EA4 /* PBXTargetDependency */,
+			);
+			name = BlockerInboxTrialTests;
+			productName = BlockerInboxTrialTests;
+			productReference = A341B494987449E01E7BFB8B /* BlockerInboxTrialTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D795E814F02DE854F5670E16 /* BlockerInboxTrial */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64D2C28B9DA9515D6739EB28 /* Build configuration list for PBXNativeTarget "BlockerInboxTrial" */;
+			buildPhases = (
+				61EFE29FC94CB5DA8577036F /* Sources */,
+				977131D9DD81D1A345EBE1A1 /* Frameworks */,
+				66EFA8C6F38CC523B93FB5E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlockerInboxTrial;
+			productName = BlockerInboxTrial;
+			productReference = 6B53177F3B6B1ED350C90CB7 /* BlockerInboxTrial.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1AB8EB082993419DE534C9B2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					582FFB03589CABC4FDADBCD7 = {
+						TestTargetID = D795E814F02DE854F5670E16;
+					};
+				};
+			};
+			buildConfigurationList = 8F905FEB4D99D40A79F663B8 /* Build configuration list for PBXProject "BlockerInboxTrial" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 75103DE86E02C943BB7875D2;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 8A6566E7CECE131518513893 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D795E814F02DE854F5670E16 /* BlockerInboxTrial */,
+				582FFB03589CABC4FDADBCD7 /* BlockerInboxTrialTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		66EFA8C6F38CC523B93FB5E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D58DE49BAEEC6FFC0894DA89 /* item.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF76F87FB780CD48EC46D56D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		61EFE29FC94CB5DA8577036F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1546A9234C2CC8F6ECF3209C /* BlockerInboxTrialApp.swift in Sources */,
+				D00D7EBFBCD263D570061AC2 /* InboxView.swift in Sources */,
+				5C248509103D80830E243E68 /* ItemDetailView.swift in Sources */,
+				AE0FE3DF977EB570639ADFA8 /* BlockerItem.swift in Sources */,
+				10FFB2C9B812D836CB6BF630 /* ItemLoader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97FF30A7688DC6AC8529C32D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BA44B0DB353F87D8F50CDD6 /* ItemLoaderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F5C0DEBB7F466DC4C4817EA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BlockerInboxTrial;
+			target = D795E814F02DE854F5670E16 /* BlockerInboxTrial */;
+			targetProxy = 855ED6C4255D919D5D68A075 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C5F595CEE8443F1C156D3F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Blocker Inbox";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockerInboxTrial;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6240907B95150776F1956761 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7BE21C109325BCF4DF50208A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Blocker Inbox";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockerInboxTrial;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9056D00BA1B205F4FD33C1BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockerInboxTrialTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlockerInboxTrial.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BlockerInboxTrial";
+			};
+			name = Release;
+		};
+		989FA4BD20FE66A033387B86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EACDEE9E0FD35E0F0FCCCD39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockerInboxTrialTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlockerInboxTrial.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BlockerInboxTrial";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0365078D13001A0F5150C088 /* Build configuration list for PBXNativeTarget "BlockerInboxTrialTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9056D00BA1B205F4FD33C1BA /* Release */,
+				EACDEE9E0FD35E0F0FCCCD39 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		64D2C28B9DA9515D6739EB28 /* Build configuration list for PBXNativeTarget "BlockerInboxTrial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C5F595CEE8443F1C156D3F9 /* Release */,
+				7BE21C109325BCF4DF50208A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F905FEB4D99D40A79F663B8 /* Build configuration list for PBXProject "BlockerInboxTrial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6240907B95150776F1956761 /* Debug */,
+				989FA4BD20FE66A033387B86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1AB8EB082993419DE534C9B2 /* Project object */;
+}

@@ -42,6 +42,10 @@ private struct ItemCard: View {
     let item: BlockerItem
     let answer: String?
 
+    private var answeredOption: BlockerItem.Option? {
+        item.options.first { $0.key == answer }
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             if let blocked = item.blocked {
@@ -54,8 +58,8 @@ private struct ItemCard: View {
             Text(item.why)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
-            if let answer {
-                Label("回答済み: \(answer)", systemImage: "checkmark.circle.fill")
+            if let answeredOption {
+                Label("回答済み: \(answeredOption.label)", systemImage: "checkmark.circle.fill")
                     .font(.caption)
                     .foregroundStyle(.green)
             } else if let due = item.due {

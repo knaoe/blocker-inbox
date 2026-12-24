@@ -6,7 +6,6 @@ struct ItemDetailView: View {
     @Binding var answer: String?
 
     @State private var pendingOption: BlockerItem.Option?
-    @State private var isConfirming = false
 
     var body: some View {
         List {
@@ -27,15 +26,14 @@ struct ItemDetailView: View {
                     }
                 }
                 ForEach(item.stakes ?? [], id: \.self) { stake in
-                    Label(stakeLabel(stake), systemImage: "exclamationmark.triangle.fill")
-                        .foregroundStyle(.orange)
+                    StakeLabel(stake: stake)
                 }
             }
 
             Section("答え") {
                 ForEach(item.orderedOptions) { option in
                     Button {
-                        select(option)
+                        pendingOption = option
                     } label: {
                         optionLabel(option)
                     }
@@ -58,18 +56,10 @@ struct ItemDetailView: View {
         }
         .navigationTitle("詳細")
         .navigationBarTitleDisplayMode(.inline)
-        .confirmationDialog(
-            pendingOption?.label ?? "",
-            isPresented: $isConfirming,
-            titleVisibility: .visible,
-            presenting: pendingOption
-        ) { option in
-            Button("この答えにする") {
+        .sheet(item: $pendingOption) { option in
+            ConfirmAnswerView(item: item, option: option) {
                 answer = option.key
             }
-            Button("やめる", role: .cancel) {}
-        } message: { option in
-            Text(option.consequence)
         }
     }
 
@@ -92,25 +82,6 @@ struct ItemDetailView: View {
                     .foregroundStyle(.green)
                     .accessibilityLabel("選んだ答え")
             }
-        }
-    }
-
-    /// Items with any stake marker take a second tap, as on the inbox page.
-    private func select(_ option: BlockerItem.Option) {
-        if item.needsConfirmation {
-            pendingOption = option
-            isConfirming = true
-        } else {
-            answer = option.key
-        }
-    }
-
-    private func stakeLabel(_ stake: String) -> String {
-        switch stake {
-        case "irreversible": return "取り消せない"
-        case "external": return "外部に出る"
-        case "money": return "お金がかかる"
-        default: return stake
         }
     }
 }

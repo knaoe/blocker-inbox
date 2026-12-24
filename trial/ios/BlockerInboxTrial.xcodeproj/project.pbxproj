@@ -12,6 +12,7 @@
 		5C248509103D80830E243E68 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9006DFE4EBCADF747C77ACA6 /* ItemDetailView.swift */; };
 		9BA44B0DB353F87D8F50CDD6 /* ItemLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767F93A700A799813A2916C4 /* ItemLoaderTests.swift */; };
 		AE0FE3DF977EB570639ADFA8 /* BlockerItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE978F74ABCF227A42800AF4 /* BlockerItem.swift */; };
+		C36367FCB06A5EA0BA717523 /* ConfirmAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2022FA3AA64FD15F53228D /* ConfirmAnswerView.swift */; };
 		D00D7EBFBCD263D570061AC2 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33BB4637DBDEBB61F19C915 /* InboxView.swift */; };
 		D58DE49BAEEC6FFC0894DA89 /* item.json in Resources */ = {isa = PBXBuildFile; fileRef = 05E4F2BA14D87E00B4821EA9 /* item.json */; };
 /* End PBXBuildFile section */
@@ -32,11 +33,11 @@
 		767F93A700A799813A2916C4 /* ItemLoaderTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemLoaderTests.swift; sourceTree = "<group>"; };
 		9006DFE4EBCADF747C77ACA6 /* ItemDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
 		A341B494987449E01E7BFB8B /* BlockerInboxTrialTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlockerInboxTrialTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		A6B9299C994332C065FF3762 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		B42774AFB91390A3DF7835A6 /* ItemLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemLoader.swift; sourceTree = "<group>"; };
 		CE978F74ABCF227A42800AF4 /* BlockerItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerItem.swift; sourceTree = "<group>"; };
 		D33BB4637DBDEBB61F19C915 /* InboxView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
 		E36F34A6BBB80370EA1BD8EB /* BlockerInboxTrialApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BlockerInboxTrialApp.swift; sourceTree = "<group>"; };
+		EC2022FA3AA64FD15F53228D /* ConfirmAnswerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConfirmAnswerView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +67,7 @@
 				CE978F74ABCF227A42800AF4 /* BlockerItem.swift */,
 				B42774AFB91390A3DF7835A6 /* ItemLoader.swift */,
 				05E4F2BA14D87E00B4821EA9 /* item.json */,
+				EC2022FA3AA64FD15F53228D /* ConfirmAnswerView.swift */,
 			);
 			name = BlockerInboxTrial;
 			path = BlockerInboxTrial;
@@ -199,6 +201,7 @@
 				5C248509103D80830E243E68 /* ItemDetailView.swift in Sources */,
 				AE0FE3DF977EB570639ADFA8 /* BlockerItem.swift in Sources */,
 				10FFB2C9B812D836CB6BF630 /* ItemLoader.swift in Sources */,
+				C36367FCB06A5EA0BA717523 /* ConfirmAnswerView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
